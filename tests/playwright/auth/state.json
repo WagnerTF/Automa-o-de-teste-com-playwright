@@ -1,0 +1,14 @@
+{
+  "cookies": [
+    {
+      "name": "csrftoken",
+      "value": "M2VopWgXRBgbBRGeG0e0ppvUMjhlXayrhA2tWqEUDfG1MBc5qk340l7FRy3lOJ1E",
+      "domain": "automationexercise.com",
+      "path": "/",
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
